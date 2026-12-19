@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "dungeon-master-pstack",
+  "version": "0.1.0",
+  "description": "D&D-themed spell layer on top of pstack: Wish, Divination, Find-Traps and Zone-of-Truth wrap pstack workflows, a Spellbook router maps every pstack skill to a spell name, and a Dungeon Master agent runs a team as Bot Doctor, Team Lead, Engineering Lead, Scrum Master and Project Manager.",
+  "author": {
+    "name": "ZendoHealth"
+  },
+  "homepage": "https://github.com/ZendoHealth/dungeon-master-pstack",
+  "repository": "https://github.com/ZendoHealth/dungeon-master-pstack",
+  "license": "MIT",
+  "keywords": [
+    "dungeon-master-pstack",
+    "pstack",
+    "spellbook",
+    "dungeon-master",
+    "dnd",
+    "agent-style",
+    "workflow"
+  ]
+}

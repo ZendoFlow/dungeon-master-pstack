@@ -1,0 +1,16 @@
+{
+  "name": "zendohealth-dungeon-master",
+  "owner": {
+    "name": "ZendoHealth"
+  },
+  "metadata": {
+    "description": "Dungeon Master pstack: a D&D-themed spell layer on top of pstack."
+  },
+  "plugins": [
+    {
+      "name": "dungeon-master-pstack",
+      "source": ".",
+      "description": "D&D-themed Cursor plugin wrapper around pstack (Spellbook + Dungeon Master agent). Requires pstack."
+    }
+  ]
+}
