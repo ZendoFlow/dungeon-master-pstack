@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
 # PUSH-WHEN-REPO-EXISTS.sh
-# Push this local repository's main branch to ZendoHealth/dungeon-master-pstack once that
+# Push this local repository's main branch to ZendoFlow/dungeon-master-pstack once that
 # GitHub repository exists. Safe to rerun. Does nothing if the repo is missing.
 set -euo pipefail
 
-REPO="ZendoHealth/dungeon-master-pstack"
+REPO="ZendoFlow/dungeon-master-pstack"
 URL="https://github.com/${REPO}.git"
 cd "$(dirname "${BASH_SOURCE[0]}")"
 

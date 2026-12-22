@@ -1,7 +1,7 @@
 {
   "name": "zendohealth-dungeon-master",
   "owner": {
-    "name": "ZendoHealth"
+    "name": "ZendoFlow"
   },
   "metadata": {
     "description": "Dungeon Master pstack: a D&D-themed spell layer on top of pstack."

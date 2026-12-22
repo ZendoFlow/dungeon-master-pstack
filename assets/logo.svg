@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Dungeon Master pstack</title>
+  <desc id="desc">A gold open spellbook with three stacked pstack layers and a cyan rune on a deep navy plate.</desc>
+  <rect width="512" height="512" fill="#0B1220"/>
+
+  <!-- Open spellbook. Outer page tops sit under the lowest pstack slab. -->
+  <path
+    d="M256 292 L86 268 L70 418 L256 468 Z"
+    fill="#162238"
+    stroke="#E8B84A"
+    stroke-width="18"
+    stroke-linejoin="round"/>
+  <path
+    d="M256 292 L426 268 L442 418 L256 468 Z"
+    fill="#162238"
+    stroke="#E8B84A"
+    stroke-width="18"
+    stroke-linejoin="round"/>
+  <path
+    d="M256 292 L256 468"
+    fill="none"
+    stroke="#E8B84A"
+    stroke-width="16"
+    stroke-linecap="butt"/>
+
+  <!-- Two page rules per side: enough to read as a book at icon size -->
+  <g fill="none" stroke="#E8B84A" stroke-width="11" stroke-linecap="round">
+    <path d="M112 332 L214 350"/>
+    <path d="M106 380 L214 396"/>
+    <path d="M298 350 L400 332"/>
+    <path d="M298 396 L406 380"/>
+  </g>
+
+  <!-- pstack: three stacked slabs resting on the spellbook -->
+  <rect x="132" y="214" width="248" height="62" rx="16" fill="#162238" stroke="#E8B84A" stroke-width="14"/>
+  <rect x="158" y="144" width="196" height="62" rx="16" fill="#162238" stroke="#E8B84A" stroke-width="14"/>
+  <rect x="184" y="74" width="144" height="62" rx="16" fill="#071018" stroke="#4DE1FF" stroke-width="14"/>
+
+  <!-- Cyan spell spark -->
+  <polygon points="256,88 271,105 256,122 241,105" fill="#4DE1FF"/>
+  <circle cx="256" cy="105" r="5.5" fill="#F4FEFF"/>
+</svg>
