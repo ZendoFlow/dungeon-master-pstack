@@ -15,7 +15,7 @@ Install pstack first:
 Then add this repository as a marketplace and install the plugin:
 
 ```bash
-/plugin marketplace add ZendoHealth/dungeon-master-pstack
+/plugin marketplace add ZendoFlow/dungeon-master-pstack
 /plugin install dungeon-master-pstack@zendohealth-dungeon-master
 ```
 
@@ -24,11 +24,25 @@ In Claude Code:
 ```bash
 /plugin marketplace add cursor/plugins
 /plugin install pstack@cursor-plugins
-/plugin marketplace add ZendoHealth/dungeon-master-pstack
+/plugin marketplace add ZendoFlow/dungeon-master-pstack
 /plugin install dungeon-master-pstack@zendohealth-dungeon-master
 ```
 
+The marketplace install slug stays `zendohealth-dungeon-master`. Other repositories, including [ZendoFlow/dungeon-master-bot](https://github.com/ZendoFlow/dungeon-master-bot), install this plugin as `dungeon-master-pstack@zendohealth-dungeon-master`. The GitHub org in the clone URL is now `ZendoFlow`.
+
 Then run [`/setup-pstack`](https://github.com/cursor/plugins/blob/main/pstack/skills/setup-pstack/SKILL.md) ([`/Attunement`](./skills/attunement/SKILL.md)) once to pick models and a reasoning budget.
+
+The marketplace logo is [`assets/logo.svg`](./assets/logo.svg). After this change is on `main`, the raw file is:
+
+```
+https://raw.githubusercontent.com/ZendoFlow/dungeon-master-pstack/main/assets/logo.svg
+```
+
+Check the repository files, manifests, logo, and skill/agent frontmatter:
+
+```bash
+bash scripts/verify-plugin.sh
+```
 
 ## D&D Spellbook: 36 pstack wrappers
 
@@ -98,12 +112,14 @@ pstack's `principle-*` leaf skills have no D&D wrapper; the Spellbook points to 
 ## Layout
 
 ```
-.cursor-plugin/plugin.json        Cursor plugin manifest
-.cursor-plugin/marketplace.json   marketplace entry (source ".")
+.cursor-plugin/plugin.json        Cursor plugin manifest (logo: assets/logo.svg)
+.cursor-plugin/marketplace.json   marketplace entry (source "."); slug zendohealth-dungeon-master
 .claude-plugin/                   Claude Code marketplace and manifest
 plugin.json                       agent-plugins metadata
+assets/logo.svg                   square marketplace logo
 agents/dungeon-master.md          Dungeon Master agent
 skills/<spell>/SKILL.md           Spellbook + 36 wrappers + 6 general spells
+scripts/verify-plugin.sh          JSON, logo, frontmatter, and slug checks
 PUSH-WHEN-REPO-EXISTS.sh          push main once the GitHub repo exists
 ```
 

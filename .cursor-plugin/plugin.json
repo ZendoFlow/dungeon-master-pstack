@@ -4,11 +4,12 @@
   "version": "0.1.0",
   "description": "D&D-themed spell layer on top of pstack: Wish, Divination, Find-Traps and Zone-of-Truth wrap pstack workflows, a Spellbook router maps every pstack skill to a spell name, and a Dungeon Master agent runs a team as Bot Doctor, Team Lead, Engineering Lead, Scrum Master and Project Manager.",
   "author": {
-    "name": "ZendoHealth"
+    "name": "ZendoFlow"
   },
-  "homepage": "https://github.com/ZendoHealth/dungeon-master-pstack",
-  "repository": "https://github.com/ZendoHealth/dungeon-master-pstack",
+  "homepage": "https://github.com/ZendoFlow/dungeon-master-pstack",
+  "repository": "https://github.com/ZendoFlow/dungeon-master-pstack",
   "license": "MIT",
+  "logo": "assets/logo.svg",
   "keywords": [
     "dungeon-master-pstack",
     "pstack",
