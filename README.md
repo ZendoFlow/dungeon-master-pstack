@@ -91,11 +91,11 @@ bash scripts/verify-plugin.sh
 | --- | --- |
 | [`/Spellbook`](./skills/spellbook/SKILL.md) | Router for every spell in this plugin |
 | [`/Polymorph`](./skills/polymorph/SKILL.md) | Rewrite a modest prompt into an ambitious one, then stop for review |
-| [`/True-Polymorph`](./skills/true-polymorph/SKILL.md) | Polymorph, then Wish, then Codify |
-| [`/Prayer`](./skills/prayer/SKILL.md) | Pick the best skill stack with Augury and run it end-to-end without a separate approval |
+| [`/True-Polymorph`](./skills/true-polymorph/SKILL.md) | Polymorph, then Wish, then Firebolt |
+| [`/Magic-Missle`](./skills/magic-missle/SKILL.md) | Pick the best skill stack with Augury and run it end-to-end without a separate approval |
 | [`/Remove-Curse`](./skills/remove-curse/SKILL.md) | Remove a named obsolete instruction, keeping valid duties and history |
-| [`/Hunch`](./skills/hunch/SKILL.md) | Prove a claim before stating it; otherwise label it a hunch |
-| [`/Codify`](./skills/codify/SKILL.md) | Put a decision in its one canonical home, cited, with proof |
+| [`/Detect-Magic`](./skills/detect-magic/SKILL.md) | Prove a claim before stating it; otherwise label it a hunch |
+| [`/Firebolt`](./skills/firebolt/SKILL.md) | Put a decision in its one canonical home, cited, with proof |
 
 pstack's `principle-*` leaf skills have no D&D wrapper; the Spellbook points to them directly.
 
