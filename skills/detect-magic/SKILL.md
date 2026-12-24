@@ -1,11 +1,11 @@
 ---
-name: hunch
+name: detect-magic
 description: >-
-  Use before stating any cause, answer, number or status you haven't tested:
-  prove it first, and only if you truly can't, label it with this skill's
-  hunch format.
+  Use when the owner invokes /Detect-Magic, or before stating any cause,
+  answer, number or status you haven't tested: prove it first, and only if
+  you truly can't, label it with this skill's hunch format.
 ---
-# Hunch
+# Detect Magic
 
 Confirm first. A hunch is the last resort, never the default.
 

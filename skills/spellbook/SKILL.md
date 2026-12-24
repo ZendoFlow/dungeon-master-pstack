@@ -62,11 +62,12 @@ The Spellbook is the router for **Dungeon Master pstack**, a D&D-themed layer on
 | --- | --- | --- |
 | Spellbook | `/Spellbook` | This router |
 | Polymorph | `/Polymorph` | Rewrite a modest prompt into an ambitious one, then stop for review |
-| True-Polymorph | `/True-Polymorph` | Polymorph, then Wish, then Codify |
-| Prayer | `/Prayer` | Pick the best skill stack with Augury and run it end-to-end without a separate approval |
+| True-Polymorph | `/True-Polymorph` | Polymorph, then Wish, then Firebolt |
+| Magic-Missle | `/Magic-Missle` | Pick the best skill stack with Augury and run it end-to-end without a separate approval |
 | Remove Curse | `/Remove-Curse` | Remove a named obsolete instruction while keeping valid duties and history |
-| Hunch | `/Hunch` | Prove a claim before stating it; otherwise label it a hunch |
-| Codify | `/Codify` | Put a decision in its one canonical home, cited, with proof |
+| Detect-Magic | `/Detect-Magic` | Prove a claim before stating it; otherwise label it a hunch |
+| Firebolt | `/Firebolt` | Put a decision in its one canonical home, cited, with proof |
+| Find-The-Path | `/Find-The-Path` | Write a numbered step-by-step guide with direct URLs, step context, exact inputs, and done checks |
 
 ## Principles
 pstack ships one leaf skill per principle, named `principle-*` (for example `principle-prove-it-works`, `principle-laziness-protocol`, `principle-subtract-before-you-add`). These have no D&D wrapper. Read the leaf skill before citing or applying it.

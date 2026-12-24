@@ -91,11 +91,12 @@ bash scripts/verify-plugin.sh
 | --- | --- |
 | [`/Spellbook`](./skills/spellbook/SKILL.md) | Router for every spell in this plugin |
 | [`/Polymorph`](./skills/polymorph/SKILL.md) | Rewrite a modest prompt into an ambitious one, then stop for review |
-| [`/True-Polymorph`](./skills/true-polymorph/SKILL.md) | Polymorph, then Wish, then Codify |
-| [`/Prayer`](./skills/prayer/SKILL.md) | Pick the best skill stack with Augury and run it end-to-end without a separate approval |
+| [`/True-Polymorph`](./skills/true-polymorph/SKILL.md) | Polymorph, then Wish, then Firebolt |
+| [`/Magic-Missle`](./skills/magic-missle/SKILL.md) | Pick the best skill stack with Augury and run it end-to-end without a separate approval |
 | [`/Remove-Curse`](./skills/remove-curse/SKILL.md) | Remove a named obsolete instruction, keeping valid duties and history |
-| [`/Hunch`](./skills/hunch/SKILL.md) | Prove a claim before stating it; otherwise label it a hunch |
-| [`/Codify`](./skills/codify/SKILL.md) | Put a decision in its one canonical home, cited, with proof |
+| [`/Detect-Magic`](./skills/detect-magic/SKILL.md) | Prove a claim before stating it; otherwise label it a hunch |
+| [`/Firebolt`](./skills/firebolt/SKILL.md) | Put a decision in its one canonical home, cited, with proof |
+| [`/Find-The-Path`](./skills/find-the-path/SKILL.md) | Write a numbered step-by-step guide with direct URLs, step context, exact inputs, and done checks |
 
 pstack's `principle-*` leaf skills have no D&D wrapper; the Spellbook points to them directly.
 
@@ -118,7 +119,7 @@ pstack's `principle-*` leaf skills have no D&D wrapper; the Spellbook points to 
 plugin.json                       agent-plugins metadata
 assets/logo.svg                   square marketplace logo
 agents/dungeon-master.md          Dungeon Master agent
-skills/<spell>/SKILL.md           Spellbook + 36 wrappers + 6 general spells
+skills/<spell>/SKILL.md           Spellbook + 36 wrappers + 7 general spells
 scripts/verify-plugin.sh          JSON, logo, frontmatter, and slug checks
 PUSH-WHEN-REPO-EXISTS.sh          push main once the GitHub repo exists
 ```

@@ -1,11 +1,11 @@
 ---
-name: codify
+name: firebolt
 description: >-
-  Use when the owner runs /Codify or says to codify something: take their
+  Use when the owner runs /Firebolt or says to codify something: take their
   rule, decision, fact or preference and put it in its single right canonical
   home, cited, with proof.
 ---
-# Codify
+# Firebolt
 
 Take what the owner said and make it permanent in the one right place. Do the work, then report back. Don't ask first unless the target can't be decided.
 
