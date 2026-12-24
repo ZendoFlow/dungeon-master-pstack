@@ -67,6 +67,7 @@ The Spellbook is the router for **Dungeon Master pstack**, a D&D-themed layer on
 | Remove Curse | `/Remove-Curse` | Remove a named obsolete instruction while keeping valid duties and history |
 | Detect-Magic | `/Detect-Magic` | Prove a claim before stating it; otherwise label it a hunch |
 | Firebolt | `/Firebolt` | Put a decision in its one canonical home, cited, with proof |
+| Find-The-Path | `/Find-The-Path` | Write a numbered step-by-step guide with direct URLs, step context, exact inputs, and done checks |
 
 ## Principles
 pstack ships one leaf skill per principle, named `principle-*` (for example `principle-prove-it-works`, `principle-laziness-protocol`, `principle-subtract-before-you-add`). These have no D&D wrapper. Read the leaf skill before citing or applying it.
