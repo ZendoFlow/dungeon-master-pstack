@@ -58,7 +58,6 @@ bash scripts/verify-plugin.sh
 | [`/Detect-Thoughts`](./skills/detect-thoughts/SKILL.md) | Restate in your own words what you think the user's intent is before executing. | pstack `in-your-own-words` |
 | [`/Disguise-Self`](./skills/disguise-self/SKILL.md) | Teach the expert mental models and vocabulary for what the operator is doing. | pstack `reframe` |
 | [`/Divination`](./skills/divination/SKILL.md) | design an auditable, phased playbook with falsifiable verification when no narrower playbook fits. | pstack `figure-it-out` |
-| [`/Dream`](./skills/dream/SKILL.md) | Catch the user up on what changed in this chat since they were last active. | pstack `ketchup` |
 | [`/Fabricate`](./skills/fabricate/SKILL.md) | Apply strict TypeScript best practices when reading, writing, or reviewing .ts/.tsx files. | pstack `typescript-best-practices` |
 | [`/Find-Traps`](./skills/find-traps/SKILL.md) | find what a change, diff, rename, or rollout could break somewhere else before shipping. | pstack `blast-radius` |
 | [`/Geas`](./skills/geas/SKILL.md) | Generate a project-local skill that formally verifies critical invariants. | pstack `create-formal-verification-skill` |
@@ -69,9 +68,10 @@ bash scripts/verify-plugin.sh
 | [`/Legend-Lore`](./skills/legend-lore/SKILL.md) | Reconstruct recent working context, files, decisions, and state from transcripts and history. | pstack `recall` |
 | [`/Magic-Mouth`](./skills/magic-mouth/SKILL.md) | Build a custom interactive UI (Page, Canvas, dashboard, or tracker) for a bot. | pstack `make-bot-ui` |
 | [`/Magic-Weapon`](./skills/magic-weapon/SKILL.md) | Make a task deeper and tighter, not bigger, then rewrite the brief cleanly. | pstack `sharpen` |
-| [`/Major-Image`](./skills/major-image/SKILL.md) | Catch the user up like Dream (ketchup), with a short generated recap video. | pstack `ketchup-video` |
+| [`/Major-Image`](./skills/major-image/SKILL.md) | Catch the user up like Minor-Image (ketchup), with a short generated recap video. | pstack `ketchup-video` |
 | [`/Mending`](./skills/mending/SKILL.md) | Find mistakes agents keep repeating in a repo or workflow and fix the root cause structurally. | pstack `correct` |
 | [`/Mighty-Fortress`](./skills/mighty-fortress/SKILL.md) | Sketch types, signatures, interfaces, and module structure before writing code. | pstack `architect` |
+| [`/Minor-Image`](./skills/minor-image/SKILL.md) | Catch the user up on what changed in this chat since they were last active. | pstack `ketchup` |
 | [`/Mirror-Image`](./skills/mirror-image/SKILL.md) | Spawn N parallel candidates on the same task and pick the best verified output. | pstack `arena` |
 | [`/Modify-Memory`](./skills/modify-memory/SKILL.md) | Mine the active transcript for durable learnings, rules, and process improvements. | pstack `reflect` |
 | [`/Purify-Food-And-Drink`](./skills/purify-food-and-drink/SKILL.md) | Cut AI tells, filler, hedging, and fluff from any writing. | pstack `unslop` |
@@ -97,6 +97,7 @@ bash scripts/verify-plugin.sh
 | [`/Detect-Magic`](./skills/detect-magic/SKILL.md) | Prove a claim before stating it; otherwise label it a hunch |
 | [`/Firebolt`](./skills/firebolt/SKILL.md) | Put a decision in its one canonical home, cited, with proof |
 | [`/Find-The-Path`](./skills/find-the-path/SKILL.md) | Write a numbered step-by-step guide with direct URLs, step context, exact inputs, and done checks |
+| [`/Sending`](./skills/sending/SKILL.md) | Cascade an informational update from the owner across the bot team verbatim with per-bot receipt tracking |
 
 pstack's `principle-*` leaf skills have no D&D wrapper; the Spellbook points to them directly.
 
@@ -119,7 +120,7 @@ pstack's `principle-*` leaf skills have no D&D wrapper; the Spellbook points to 
 plugin.json                       agent-plugins metadata
 assets/logo.svg                   square marketplace logo
 agents/dungeon-master.md          Dungeon Master agent
-skills/<spell>/SKILL.md           Spellbook + 36 wrappers + 7 general spells
+skills/<spell>/SKILL.md           Spellbook + 36 wrappers + 8 general spells
 scripts/verify-plugin.sh          JSON, logo, frontmatter, and slug checks
 PUSH-WHEN-REPO-EXISTS.sh          push main once the GitHub repo exists
 ```

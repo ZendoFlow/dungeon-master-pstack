@@ -1,7 +1,7 @@
 ---
 name: major-image
 description: >-
-  D&D name for pstack ketchup-video: Catch the user up like Dream (ketchup), with a short generated recap video.
+  D&D name for pstack ketchup-video: Catch the user up like Minor-Image (ketchup), with a short generated recap video.
 ---
 # Major-Image
 

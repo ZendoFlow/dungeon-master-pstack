@@ -29,7 +29,6 @@ The Spellbook is the router for **Dungeon Master pstack**, a D&D-themed layer on
 | Detect-Thoughts | `/Detect-Thoughts` | Restate in your own words what you think the user's intent is before executing. | pstack `in-your-own-words` |
 | Disguise-Self | `/Disguise-Self` | Teach the expert mental models and vocabulary for what the operator is doing. | pstack `reframe` |
 | Divination | `/Divination` | design an auditable, phased playbook with falsifiable verification when no narrower playbook fits. | pstack `figure-it-out` |
-| Dream | `/Dream` | Catch the user up on what changed in this chat since they were last active. | pstack `ketchup` |
 | Fabricate | `/Fabricate` | Apply strict TypeScript best practices when reading, writing, or reviewing .ts/.tsx files. | pstack `typescript-best-practices` |
 | Find-Traps | `/Find-Traps` | find what a change, diff, rename, or rollout could break somewhere else before shipping. | pstack `blast-radius` |
 | Geas | `/Geas` | Generate a project-local skill that formally verifies critical invariants. | pstack `create-formal-verification-skill` |
@@ -40,9 +39,10 @@ The Spellbook is the router for **Dungeon Master pstack**, a D&D-themed layer on
 | Legend-Lore | `/Legend-Lore` | Reconstruct recent working context, files, decisions, and state from transcripts and history. | pstack `recall` |
 | Magic-Mouth | `/Magic-Mouth` | Build a custom interactive UI (Page, Canvas, dashboard, or tracker) for a bot. | pstack `make-bot-ui` |
 | Magic-Weapon | `/Magic-Weapon` | Make a task deeper and tighter, not bigger, then rewrite the brief cleanly. | pstack `sharpen` |
-| Major-Image | `/Major-Image` | Catch the user up like Dream (ketchup), with a short generated recap video. | pstack `ketchup-video` |
+| Major-Image | `/Major-Image` | Catch the user up like Minor-Image (ketchup), with a short generated recap video. | pstack `ketchup-video` |
 | Mending | `/Mending` | Find mistakes agents keep repeating in a repo or workflow and fix the root cause structurally. | pstack `correct` |
 | Mighty-Fortress | `/Mighty-Fortress` | Sketch types, signatures, interfaces, and module structure before writing code. | pstack `architect` |
+| Minor-Image | `/Minor-Image` | Catch the user up on what changed in this chat since they were last active. | pstack `ketchup` |
 | Mirror-Image | `/Mirror-Image` | Spawn N parallel candidates on the same task and pick the best verified output. | pstack `arena` |
 | Modify-Memory | `/Modify-Memory` | Mine the active transcript for durable learnings, rules, and process improvements. | pstack `reflect` |
 | Purify-Food-And-Drink | `/Purify-Food-And-Drink` | Cut AI tells, filler, hedging, and fluff from any writing. | pstack `unslop` |
@@ -68,6 +68,7 @@ The Spellbook is the router for **Dungeon Master pstack**, a D&D-themed layer on
 | Detect-Magic | `/Detect-Magic` | Prove a claim before stating it; otherwise label it a hunch |
 | Firebolt | `/Firebolt` | Put a decision in its one canonical home, cited, with proof |
 | Find-The-Path | `/Find-The-Path` | Write a numbered step-by-step guide with direct URLs, step context, exact inputs, and done checks |
+| Sending | `/Sending` | Cascade an informational update from the owner across the bot team verbatim with per-bot receipt tracking |
 
 ## Principles
 pstack ships one leaf skill per principle, named `principle-*` (for example `principle-prove-it-works`, `principle-laziness-protocol`, `principle-subtract-before-you-add`). These have no D&D wrapper. Read the leaf skill before citing or applying it.
