@@ -21,7 +21,6 @@ The Spellbook is the router for **Dungeon Master pstack**, a D&D-themed layer on
 | --- | --- | --- | --- |
 | Alarm | `/Alarm` | Generate a project-local verification skill and zero-AI smoke checks for a site or app. | pstack `create-verification-skill` |
 | Arcane-Eye | `/Arcane-Eye` | Keep a reviewable decision trail for long-running or multi-step work. | pstack `show-me-your-work` |
-| Attunement | `/Attunement` | Configure which models and settings pstack skills use per role. | pstack `setup-pstack` |
 | Augury | `/Augury` | Recommend the best skill stack and workflow for the user's current task. | pstack `poteto-help` |
 | Banishment | `/Banishment` | Audit code comments, remove noise/restatements, and fix underlying clarity issues. | pstack `no-comments` |
 | Clone | `/Clone` | Identify repeatable manual work and turn it into a clean, reliable automation or routine. | pstack `automate-me` |
@@ -45,6 +44,7 @@ The Spellbook is the router for **Dungeon Master pstack**, a D&D-themed layer on
 | Minor-Image | `/Minor-Image` | Catch the user up on what changed in this chat since they were last active. | pstack `ketchup` |
 | Mirror-Image | `/Mirror-Image` | Spawn N parallel candidates on the same task and pick the best verified output. | pstack `arena` |
 | Modify-Memory | `/Modify-Memory` | Mine the active transcript for durable learnings, rules, and process improvements. | pstack `reflect` |
+| Prepare-Spells | `/Prepare-Spells` | Configure which models and settings pstack skills use per role. | pstack `setup-pstack` |
 | Purify-Food-And-Drink | `/Purify-Food-And-Drink` | Cut AI tells, filler, hedging, and fluff from any writing. | pstack `unslop` |
 | Regenerate | `/Regenerate` | Bring a project's formal verification skill and proofs back in line with code changes. | pstack `maintain-formal-verification-skill` |
 | Shield | `/Shield` | Test-driven development loop: write a failing test first, implement the minimum fix, refactor. | pstack `tdd` |
@@ -69,6 +69,10 @@ The Spellbook is the router for **Dungeon Master pstack**, a D&D-themed layer on
 | Firebolt | `/Firebolt` | Put a decision in its one canonical home, cited, with proof |
 | Find-The-Path | `/Find-The-Path` | Write a numbered step-by-step guide with direct URLs, step context, exact inputs, and done checks |
 | Sending | `/Sending` | Cascade an informational update from the owner across the bot team verbatim with per-bot receipt tracking |
+| Dream | `/Dream` | Co-design a new product, feature, workflow, or system from scratch, then stop for review before building |
+| Ohio | `/Ohio` | Return to the keyboard: mark ATK, run Minor-Image, diff the AFK snapshot, and open choice cards for input |
+| Sayonara | `/Sayonara` | Step away from the keyboard: mark AFK, run Minor-Image, and save unfinished status to the AFK page |
+| Telepathy | `/Telepathy` | Hand off work to a bot in another division over a shared Slack channel, with ACK, proof, and follow-up |
 
 ## Principles
 pstack ships one leaf skill per principle, named `principle-*` (for example `principle-prove-it-works`, `principle-laziness-protocol`, `principle-subtract-before-you-add`). These have no D&D wrapper. Read the leaf skill before citing or applying it.
