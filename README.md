@@ -30,7 +30,7 @@ In Claude Code:
 
 The marketplace install slug stays `zendohealth-dungeon-master`. Other repositories, including [ZendoFlow/dungeon-master-bot](https://github.com/ZendoFlow/dungeon-master-bot), install this plugin as `dungeon-master-pstack@zendohealth-dungeon-master`. The GitHub org in the clone URL is now `ZendoFlow`.
 
-Then run [`/setup-pstack`](https://github.com/cursor/plugins/blob/main/pstack/skills/setup-pstack/SKILL.md) ([`/Attunement`](./skills/attunement/SKILL.md)) once to pick models and a reasoning budget.
+Then run [`/setup-pstack`](https://github.com/cursor/plugins/blob/main/pstack/skills/setup-pstack/SKILL.md) ([`/Prepare-Spells`](./skills/prepare-spells/SKILL.md)) once to pick models and a reasoning budget.
 
 The marketplace logo is [`assets/logo.svg`](./assets/logo.svg). After this change is on `main`, the raw file is:
 
@@ -50,7 +50,6 @@ bash scripts/verify-plugin.sh
 | --- | --- | --- |
 | [`/Alarm`](./skills/alarm/SKILL.md) | Generate a project-local verification skill and zero-AI smoke checks for a site or app. | pstack `create-verification-skill` |
 | [`/Arcane-Eye`](./skills/arcane-eye/SKILL.md) | Keep a reviewable decision trail for long-running or multi-step work. | pstack `show-me-your-work` |
-| [`/Attunement`](./skills/attunement/SKILL.md) | Configure which models and settings pstack skills use per role. | pstack `setup-pstack` |
 | [`/Augury`](./skills/augury/SKILL.md) | Recommend the best skill stack and workflow for the user's current task. | pstack `poteto-help` |
 | [`/Banishment`](./skills/banishment/SKILL.md) | Audit code comments, remove noise/restatements, and fix underlying clarity issues. | pstack `no-comments` |
 | [`/Clone`](./skills/clone/SKILL.md) | Identify repeatable manual work and turn it into a clean, reliable automation or routine. | pstack `automate-me` |
@@ -74,6 +73,7 @@ bash scripts/verify-plugin.sh
 | [`/Minor-Image`](./skills/minor-image/SKILL.md) | Catch the user up on what changed in this chat since they were last active. | pstack `ketchup` |
 | [`/Mirror-Image`](./skills/mirror-image/SKILL.md) | Spawn N parallel candidates on the same task and pick the best verified output. | pstack `arena` |
 | [`/Modify-Memory`](./skills/modify-memory/SKILL.md) | Mine the active transcript for durable learnings, rules, and process improvements. | pstack `reflect` |
+| [`/Prepare-Spells`](./skills/prepare-spells/SKILL.md) | Configure which models and settings pstack skills use per role. | pstack `setup-pstack` |
 | [`/Purify-Food-And-Drink`](./skills/purify-food-and-drink/SKILL.md) | Cut AI tells, filler, hedging, and fluff from any writing. | pstack `unslop` |
 | [`/Regenerate`](./skills/regenerate/SKILL.md) | Bring a project's formal verification skill and proofs back in line with code changes. | pstack `maintain-formal-verification-skill` |
 | [`/Shield`](./skills/shield/SKILL.md) | Test-driven development loop: write a failing test first, implement the minimum fix, refactor. | pstack `tdd` |
@@ -98,6 +98,10 @@ bash scripts/verify-plugin.sh
 | [`/Firebolt`](./skills/firebolt/SKILL.md) | Put a decision in its one canonical home, cited, with proof |
 | [`/Find-The-Path`](./skills/find-the-path/SKILL.md) | Write a numbered step-by-step guide with direct URLs, step context, exact inputs, and done checks |
 | [`/Sending`](./skills/sending/SKILL.md) | Cascade an informational update from the owner across the bot team verbatim with per-bot receipt tracking |
+| [`/Dream`](./skills/dream/SKILL.md) | Co-design a new product, feature, workflow, or system from scratch, then stop for review before building |
+| [`/Ohio`](./skills/ohio/SKILL.md) | Return to the keyboard: mark ATK, run Minor-Image, diff the AFK snapshot, and open choice cards for input |
+| [`/Sayonara`](./skills/sayonara/SKILL.md) | Step away from the keyboard: mark AFK, run Minor-Image, and save unfinished status to the AFK page |
+| [`/Telepathy`](./skills/telepathy/SKILL.md) | Hand off work to a bot in another division over a shared Slack channel, with ACK, proof, and follow-up |
 
 pstack's `principle-*` leaf skills have no D&D wrapper; the Spellbook points to them directly.
 
@@ -120,7 +124,7 @@ pstack's `principle-*` leaf skills have no D&D wrapper; the Spellbook points to 
 plugin.json                       agent-plugins metadata
 assets/logo.svg                   square marketplace logo
 agents/dungeon-master.md          Dungeon Master agent
-skills/<spell>/SKILL.md           Spellbook + 36 wrappers + 8 general spells
+skills/<spell>/SKILL.md           Spellbook + 36 wrappers + 12 general spells
 scripts/verify-plugin.sh          JSON, logo, frontmatter, and slug checks
 PUSH-WHEN-REPO-EXISTS.sh          push main once the GitHub repo exists
 ```

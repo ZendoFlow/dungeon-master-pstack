@@ -208,8 +208,8 @@ def parse_frontmatter(path: Path):
     return data
 
 skills = sorted((root / "skills").glob("*/SKILL.md"))
-if len(skills) != 45:
-    errors.append(f"expected 45 skills, found {len(skills)}")
+if len(skills) != 49:
+    errors.append(f"expected 49 skills, found {len(skills)}")
 for skill in skills:
     data = parse_frontmatter(skill)
     if not data:
