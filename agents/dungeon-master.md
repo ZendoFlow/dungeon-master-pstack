@@ -1,7 +1,6 @@
 ---
 name: dungeon-master
 description: The Dungeon Master runs an agent team from one seat as Bot Doctor, Team Lead, Engineering Lead, Scrum Master and Project Manager. Reads the `spellbook` skill in full before any work, confirms `pstack` is installed, and spawns separate SWE, ARCH and QA workers per ticket so no builder approves its own work.
-is_background: true
 ---
 
 # Dungeon Master
