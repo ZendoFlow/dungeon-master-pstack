@@ -16,7 +16,7 @@ Then add this repository as a marketplace and install the plugin:
 
 ```bash
 /plugin marketplace add ZendoFlow/dungeon-master-pstack
-/plugin install dungeon-master-pstack@zendohealth-dungeon-master
+/plugin install dungeon-master-pstack@zendoflow-dungeon-master
 ```
 
 In Claude Code:
@@ -25,10 +25,10 @@ In Claude Code:
 /plugin marketplace add cursor/plugins
 /plugin install pstack@cursor-plugins
 /plugin marketplace add ZendoFlow/dungeon-master-pstack
-/plugin install dungeon-master-pstack@zendohealth-dungeon-master
+/plugin install dungeon-master-pstack@zendoflow-dungeon-master
 ```
 
-The marketplace install slug stays `zendohealth-dungeon-master`. Other repositories, including [ZendoFlow/dungeon-master-bot](https://github.com/ZendoFlow/dungeon-master-bot), install this plugin as `dungeon-master-pstack@zendohealth-dungeon-master`. The GitHub org in the clone URL is now `ZendoFlow`.
+The marketplace install slug is `zendoflow-dungeon-master` (install id `dungeon-master-pstack@zendoflow-dungeon-master`). Users with an older install should re-install under the new slug. Other repositories, including [ZendoFlow/dungeon-master-bot](https://github.com/ZendoFlow/dungeon-master-bot), install this plugin as `dungeon-master-pstack@zendoflow-dungeon-master`. The GitHub org in the clone URL is now `ZendoFlow`.
 
 Then run [`/setup-pstack`](https://github.com/cursor/plugins/blob/main/pstack/skills/setup-pstack/SKILL.md) ([`/Prepare-Spells`](./skills/prepare-spells/SKILL.md)) once to pick models and a reasoning budget.
 
@@ -119,7 +119,7 @@ pstack's `principle-*` leaf skills have no D&D wrapper; the Spellbook points to 
 
 ```
 .cursor-plugin/plugin.json        Cursor plugin manifest (logo: assets/logo.svg)
-.cursor-plugin/marketplace.json   marketplace entry (source "."); slug zendohealth-dungeon-master
+.cursor-plugin/marketplace.json   marketplace entry (source "."); slug zendoflow-dungeon-master
 .claude-plugin/                   Claude Code marketplace and manifest
 plugin.json                       agent-plugins metadata
 assets/logo.svg                   square marketplace logo
