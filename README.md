@@ -1,5 +1,7 @@
 # Dungeon Master pstack
 
+[![Verify plugin](https://github.com/ZendoFlow/dungeon-master-pstack/actions/workflows/verify-plugin.yml/badge.svg?branch=main)](https://github.com/ZendoFlow/dungeon-master-pstack/actions/workflows/verify-plugin.yml)
+
 A D&D-themed spell layer on top of [pstack](https://github.com/cursor/plugins/tree/main/pstack). pstack does the heavy lifting: principles, playbooks and rigorous agent workflows. **Dungeon Master pstack** gives 36 of those workflows D&D names, adds general spells, and ships a **Dungeon Master** agent that runs a team from one seat.
 
 The wrappers are thin. They point to pstack's skills instead of copying them, so you keep getting pstack updates.
@@ -32,7 +34,7 @@ The marketplace install slug is `zendoflow-dungeon-master` (install id `dungeon-
 
 Then run [`/setup-pstack`](https://github.com/cursor/plugins/blob/main/pstack/skills/setup-pstack/SKILL.md) ([`/Prepare-Spells`](./skills/prepare-spells/SKILL.md)) once to pick models and a reasoning budget.
 
-The marketplace logo is [`assets/logo.svg`](./assets/logo.svg). After this change is on `main`, the raw file is:
+The marketplace logo is [`assets/logo.svg`](./assets/logo.svg). The raw file on `main` is:
 
 ```
 https://raw.githubusercontent.com/ZendoFlow/dungeon-master-pstack/main/assets/logo.svg
@@ -126,7 +128,7 @@ assets/logo.svg                   square marketplace logo
 agents/dungeon-master.md          Dungeon Master agent
 skills/<spell>/SKILL.md           Spellbook + 36 wrappers + 12 general spells
 scripts/verify-plugin.sh          JSON, logo, frontmatter, and slug checks
-PUSH-WHEN-REPO-EXISTS.sh          push main once the GitHub repo exists
+PUSH-WHEN-REPO-EXISTS.sh          legacy helper that pushes main to this repository
 ```
 
 ## License
