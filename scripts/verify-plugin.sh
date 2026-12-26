@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # verify-plugin.sh - check Dungeon Master pstack files, JSON manifests, the
-# marketplace logo, skill/agent frontmatter, and the unchanged install slug.
+# marketplace logo, skill/agent frontmatter, and the zendoflow-dungeon-master install slug.
 #
 # Usage:
 #   bash scripts/verify-plugin.sh
@@ -123,8 +123,8 @@ if plugin.get("homepage") != "https://github.com/ZendoFlow/dungeon-master-pstack
 
 for rel in (".cursor-plugin/marketplace.json", ".claude-plugin/marketplace.json"):
     market = json.loads((root / rel).read_text())
-    if market.get("name") != "zendohealth-dungeon-master":
-        raise SystemExit(f"{rel} marketplace slug must stay zendohealth-dungeon-master")
+    if market.get("name") != "zendoflow-dungeon-master":
+        raise SystemExit(f"{rel} marketplace slug must be zendoflow-dungeon-master")
     names = [p.get("name") for p in market.get("plugins", [])]
     if names != ["dungeon-master-pstack"]:
         raise SystemExit(f"{rel} plugin name must stay dungeon-master-pstack")
@@ -149,7 +149,7 @@ for path in root.rglob("*"):
         stale.append(str(path.relative_to(root)))
 if stale:
     raise SystemExit("stale ZendoHealth GitHub URLs: " + ", ".join(stale))
-print("  valid    logo path, ZendoFlow URLs, unchanged install slug")
+print("  valid    logo path, ZendoFlow URLs, zendoflow-dungeon-master install slug")
 PY
 then
   :
