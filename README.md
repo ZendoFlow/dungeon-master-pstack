@@ -40,11 +40,7 @@ The marketplace logo is [`assets/logo.svg`](./assets/logo.svg). The raw file on 
 https://raw.githubusercontent.com/ZendoFlow/dungeon-master-pstack/main/assets/logo.svg
 ```
 
-Check the repository files, manifests, logo, and skill/agent frontmatter:
-
-```bash
-bash scripts/verify-plugin.sh
-```
+Check the repository files, manifests, logo, and skill/agent frontmatter. Verification runs in the `verify-plugin` GitHub Actions workflow (`.github/workflows/verify-plugin.yml`) on pull requests and pushes to `main`.
 
 ## D&D Spellbook: 36 pstack wrappers
 
@@ -127,8 +123,7 @@ plugin.json                       agent-plugins metadata
 assets/logo.svg                   square marketplace logo
 agents/dungeon-master.md          Dungeon Master agent
 skills/<spell>/SKILL.md           Spellbook + 36 wrappers + 12 general spells
-scripts/verify-plugin.sh          JSON, logo, frontmatter, and slug checks
-PUSH-WHEN-REPO-EXISTS.sh          legacy helper that pushes main to this repository
+.github/workflows/verify-plugin.yml  JSON, logo, frontmatter, and slug checks
 ```
 
 ## License
